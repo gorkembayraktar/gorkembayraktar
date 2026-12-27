@@ -14,7 +14,7 @@ neden çalıştığını soran yok.
 bilgi yerini ajana bıraktı.
 biz de bilen olmaktan onay veren olmaya terfi ettik. tebrikler.
 
-ben hâlâ anlamak istiyorum.
+
 
 ---
 
